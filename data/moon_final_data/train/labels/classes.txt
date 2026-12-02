@@ -1,0 +1,4 @@
+boulder
+crater
+shadow
+slope

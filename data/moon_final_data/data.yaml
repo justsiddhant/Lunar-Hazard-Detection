@@ -1,0 +1,11 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['boulder', 'crater', 'shadow', 'slope']
+
+# Dataset provenance:
+# Roboflow Universe: aditya-qenrs/moon_1, version 1
+# License: CC BY 4.0
+# https://universe.roboflow.com/aditya-qenrs/moon_1/dataset/1
